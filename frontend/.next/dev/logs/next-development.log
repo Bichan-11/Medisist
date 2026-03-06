@@ -1,0 +1,6 @@
+[00:00:00.996] Server  LOG     ✓ Ready in 698ms
+[00:00:16.959] Server  LOG     ○ Compiling / ...
+[00:00:22.257] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:23.059] Browser WARN    Image with src "/assets/2.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:00:26.842] Browser WARN    Image with src "/assets/2.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.

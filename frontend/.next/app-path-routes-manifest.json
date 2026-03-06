@@ -1,0 +1,15 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/auth/register/page": "/auth/register",
+  "/auth/signin/page": "/auth/signin",
+  "/doctor/dashboard/page": "/doctor/dashboard",
+  "/doctor/patients/[id]/page": "/doctor/patients/[id]",
+  "/doctor/patients/new/page": "/doctor/patients/new",
+  "/doctor/patients/page": "/doctor/patients",
+  "/doctor/reports/page": "/doctor/reports",
+  "/lab/dashboard/page": "/lab/dashboard",
+  "/lab/test-queue/[id]/page": "/lab/test-queue/[id]",
+  "/lab/test-queue/page": "/lab/test-queue",
+  "/page": "/"
+}

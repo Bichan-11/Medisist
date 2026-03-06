@@ -1,0 +1,127 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/doctor/patients/[id]",
+      "regex": "^/doctor/patients/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/doctor/patients/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/lab/test-queue/[id]",
+      "regex": "^/lab/test\\-queue/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/lab/test\\-queue/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/auth/register",
+      "regex": "^/auth/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/register(?:/)?$"
+    },
+    {
+      "page": "/auth/signin",
+      "regex": "^/auth/signin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/signin(?:/)?$"
+    },
+    {
+      "page": "/doctor/dashboard",
+      "regex": "^/doctor/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/doctor/dashboard(?:/)?$"
+    },
+    {
+      "page": "/doctor/patients",
+      "regex": "^/doctor/patients(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/doctor/patients(?:/)?$"
+    },
+    {
+      "page": "/doctor/patients/new",
+      "regex": "^/doctor/patients/new(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/doctor/patients/new(?:/)?$"
+    },
+    {
+      "page": "/doctor/reports",
+      "regex": "^/doctor/reports(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/doctor/reports(?:/)?$"
+    },
+    {
+      "page": "/lab/dashboard",
+      "regex": "^/lab/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/lab/dashboard(?:/)?$"
+    },
+    {
+      "page": "/lab/test-queue",
+      "regex": "^/lab/test\\-queue(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/lab/test\\-queue(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

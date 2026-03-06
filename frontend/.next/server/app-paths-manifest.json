@@ -1,0 +1,15 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/auth/register/page": "app/auth/register/page.js",
+  "/auth/signin/page": "app/auth/signin/page.js",
+  "/doctor/dashboard/page": "app/doctor/dashboard/page.js",
+  "/doctor/patients/[id]/page": "app/doctor/patients/[id]/page.js",
+  "/doctor/patients/new/page": "app/doctor/patients/new/page.js",
+  "/doctor/patients/page": "app/doctor/patients/page.js",
+  "/doctor/reports/page": "app/doctor/reports/page.js",
+  "/lab/dashboard/page": "app/lab/dashboard/page.js",
+  "/lab/test-queue/[id]/page": "app/lab/test-queue/[id]/page.js",
+  "/lab/test-queue/page": "app/lab/test-queue/page.js",
+  "/page": "app/page.js"
+}
