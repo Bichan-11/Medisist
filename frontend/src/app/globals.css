@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Medical theme colors - Teal primary for trust and cleanliness */
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 174 60% 45%;
+    /* Teal */
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 174 60% 65%;
+
+    --secondary: 14 80% 65%;
+    /* Warm coral */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 174 60% 95%;
+    /* Light teal accent */
+    --accent-foreground: 174 60% 20%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Role-specific colors */
+    --doctor: 210 70% 50%;
+    /* Deep blue */
+    --doctor-foreground: 0 0% 100%;
+    --doctor-light: 210 70% 70%;
+
+    --lab: 270 60% 55%;
+    /* Purple */
+    --lab-foreground: 0 0% 100%;
+    --lab-light: 270 60% 75%;
+
+    /* Status colors */
+    --status-pending: 38 92% 50%;
+    /* Amber */
+    --status-progress: 217 91% 60%;
+    /* Blue */
+    --status-completed: 142 76% 36%;
+    /* Green */
+    --status-cancelled: 0 84% 60%;
+    /* Red */
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 174 60% 45%;
+
+    --radius: 0.5rem;
+
+    --chart-1: 174 60% 45%;
+    --chart-2: 210 70% 50%;
+    --chart-3: 270 60% 55%;
+    --chart-4: 38 92% 50%;
+    --chart-5: 142 76% 36%;
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 174 60% 55%;
+    --primary-foreground: 222 47% 11%;
+    --primary-light: 174 60% 75%;
+
+    --secondary: 14 80% 55%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 174 60% 25%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --doctor: 210 70% 60%;
+    --doctor-foreground: 222 47% 11%;
+    --doctor-light: 210 70% 80%;
+
+    --lab: 270 60% 65%;
+    --lab-foreground: 222 47% 11%;
+    --lab-light: 270 60% 85%;
+
+    --status-pending: 38 92% 60%;
+    --status-progress: 217 91% 70%;
+    --status-completed: 142 76% 46%;
+    --status-cancelled: 0 84% 70%;
+
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 174 60% 55%;
+
+    --chart-1: 174 60% 55%;
+    --chart-2: 210 70% 60%;
+    --chart-3: 270 60% 65%;
+    --chart-4: 38 92% 60%;
+    --chart-5: 142 76% 46%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
